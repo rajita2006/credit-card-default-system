@@ -19,3 +19,11 @@ This project predicts whether a customer will default on credit card payments us
 pip install -r requirements.txt
 python main_analysis.py
 streamlit run app.py
+
+## Run using Docker
+docker build -t credit-streamlit .
+docker run -p 8501:8501 credit-streamlit
+
+## Run without Docker
+pip install -r requirements.txt
+streamlit run app.py
