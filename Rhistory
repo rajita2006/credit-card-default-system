@@ -1,0 +1,2 @@
+source("D:/Credit card default analysis system/credit_card_analysis.R", echo=TRUE)
+source("D:/Credit card default analysis system/credit_card_analysis.R", echo=TRUE)
